@@ -1,30 +1,79 @@
-/* Homepage styling */
-h1 {
-  text-align: center;
-  font-size: 2.5em;
-  margin-top: 2rem;
+/* Core Variables */
+:root {
+  --bg-color: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --accent-color: #2563eb; /* A modern blue */
+  --border-color: #e5e7eb;
+  --max-width: 750px;
 }
 
-ul {
-  list-style-type: none;
-  padding: 0;
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 20px;
 }
 
-li {
-  margin-bottom: 2rem;
-  border-bottom: 1px solid #ddd;
-  padding-bottom: 1rem;
+/* Layout Container */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 40px 0;
 }
 
-small {
-  color: gray;
+/* Header & Navigation */
+header {
+  border-bottom: 1px solid var(--border-color);
+  padding: 20px 0;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+header h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* Typography Enhancements */
+h1, h2, h3 {
+  color: var(--text-primary);
+  margin-top: 1.5em;
 }
 
 a {
+  color: var(--accent-color);
   text-decoration: none;
-  color: #1a73e8;
+  transition: opacity 0.2s;
 }
 
 a:hover {
   text-decoration: underline;
+  opacity: 0.8;
+}
+
+/* Post List Styling */
+.post-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.post-date {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+/* Footer Styling */
+footer {
+  margin-top: 80px;
+  padding: 40px 0;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
 }
