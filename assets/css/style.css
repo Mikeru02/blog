@@ -1,78 +1,78 @@
 ---
 ---
-/* Modern Minimalist Styles */
 :root {
-    --primary: #2563eb;
-    --text: #1f2937;
-    --bg: #f9fafb;
-    --card-bg: #ffffff;
+  --primary: #2563eb;
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
 }
 
 body {
-    background-color: var(--bg);
-    color: var(--text);
-    font-family: 'Inter', -apple-system, system-ui, sans-serif;
-    margin: 0;
-    line-height: 1.6;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb;
+  color: var(--text);
 }
 
-.main-wrapper {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 40px 20px;
+.main-container {
+  max-width: 720px; /* This prevents the "stretched" look */
+  margin: 0 auto;
+  padding: 60px 20px;
 }
 
-.header {
-    margin-bottom: 60px;
-    text-align: left;
-}
-
-.logo {
-    font-size: 1.5rem;
+.site-header {
+  margin-bottom: 60px;
+  .nav-brand {
+    font-size: 1.25rem;
     font-weight: 800;
     color: var(--primary);
     text-decoration: none;
-    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
 }
 
 h1 {
-    font-size: 2.5rem;
-    font-weight: 800;
-    margin-bottom: 0.5rem;
-    letter-spacing: -0.04em;
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  margin-bottom: 1rem;
 }
 
-/* Style the posts list like cards */
-ul {
-    padding: 0;
-    list-style: none;
+.page-content p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #374151;
 }
 
-li {
-    background: var(--card-bg);
-    margin-bottom: 1.5rem;
-    padding: 24px;
-    border-radius: 12px;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+/* Post Cards */
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 40px;
+  
+  li {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
     border: 1px solid #f3f4f6;
-    transition: transform 0.2s ease;
+    
+    a {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      &:hover { color: var(--primary); }
+    }
+  }
 }
 
-li:hover {
-    transform: translateY(-3px);
-}
-
-li a {
-    color: var(--primary);
-    font-weight: 700;
-    text-decoration: none;
-    font-size: 1.25rem;
-}
-
-.footer {
-    margin-top: 80px;
-    padding-top: 20px;
-    border-top: 1px solid #e5e7eb;
-    font-size: 0.875rem;
-    color: #6b7280;
+.site-footer {
+  margin-top: 100px;
+  padding-top: 40px;
+  border-top: 1px solid #e5e7eb;
+  color: var(--muted);
+  font-size: 0.875rem;
 }
