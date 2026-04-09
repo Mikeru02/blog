@@ -1,5 +1,4 @@
 title: Michael's Blog
 description: Thoughts, stories and updates
-# theme: minima  <-- Comment this out to use your custom CSS
-baseurl: "/blog" # <-- Must be lowercase
+baseurl: "/blog"
 url: "https://mikeru02.github.io"
