@@ -1,22 +1,15 @@
----
-layout: home
-title: Home
----
+<div class="hero">
+    <h1>Michael's Blog</h1>
+    <p>Stories, projects, and thoughts</p>
+</div>
 
-# Welcome to My Blog ✨
-
-Hi! This is my personal blog where I share stories, thoughts, and updates.
-
----
-
-## Latest Posts
-
-<ul>
-  {% for post in site.posts limit:5 %}
-    <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <small> — {{ post.date | date: "%B %-d, %Y" }}</small>
-      <p>{{ post.excerpt }}</p>
-    </li>
-  {% endfor %}
-</ul>
+<div class="posts-grid">
+    {% for post in site.posts %}
+    <a href="{{ post.url }}">
+        <div class="post-card">
+            <h2>{{ post.title }}</h2>
+            <p>{{ post.excerpt }}</p>
+        </div>
+    </a>
+    {% endfor %}
+</div>
