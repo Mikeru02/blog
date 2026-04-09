@@ -2,77 +2,92 @@
 ---
 :root {
   --primary: #2563eb;
-  --bg: #ffffff;
-  --text: #111827;
-  --muted: #6b7280;
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --card-bg: #ffffff;
 }
 
 body {
   margin: 0;
-  font-family: 'Inter', sans-serif;
-  background-color: #f9fafb;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg);
   color: var(--text);
+  -webkit-font-smoothing: antialiased;
 }
 
 .main-container {
-  max-width: 720px; /* This prevents the "stretched" look */
+  max-width: 700px;
   margin: 0 auto;
-  padding: 60px 20px;
+  padding: 80px 24px;
 }
 
 .site-header {
-  margin-bottom: 60px;
+  margin-bottom: 64px;
   .nav-brand {
-    font-size: 1.25rem;
     font-weight: 800;
     color: var(--primary);
     text-decoration: none;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: -0.02em;
+    font-size: 1.1rem;
   }
 }
 
 h1 {
-  font-size: 3rem;
+  font-size: 2.5rem;
   font-weight: 800;
-  letter-spacing: -0.05em;
-  margin-bottom: 1rem;
+  letter-spacing: -0.04em;
+  margin-bottom: 24px;
+  line-height: 1.1;
 }
 
 .page-content p {
-  font-size: 1.125rem;
-  line-height: 1.8;
-  color: #374151;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 32px;
 }
 
-/* Post Cards */
+/* Let's style your post list into cards */
 .post-list {
   list-style: none;
   padding: 0;
-  margin-top: 40px;
-  
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
   li {
-    background: white;
-    padding: 30px;
+    background: var(--card-bg);
+    padding: 24px;
     border-radius: 16px;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-    margin-bottom: 20px;
-    border: 1px solid #f3f4f6;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
     
+    &:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
     a {
-      font-size: 1.5rem;
+      display: block;
+      font-size: 1.25rem;
       font-weight: 700;
       color: var(--text);
       text-decoration: none;
-      &:hover { color: var(--primary); }
+      margin-bottom: 4px;
+    }
+
+    .post-meta {
+      font-size: 0.875rem;
+      color: #64748b;
     }
   }
 }
 
 .site-footer {
   margin-top: 100px;
-  padding-top: 40px;
-  border-top: 1px solid #e5e7eb;
-  color: var(--muted);
+  padding-top: 32px;
+  border-top: 1px solid #e2e8f0;
+  color: #94a3b8;
   font-size: 0.875rem;
 }
